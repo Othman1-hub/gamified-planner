@@ -1,0 +1,22 @@
+spring:
+  datasource:
+    url: jdbc:h2:mem:notificationservice;MODE=PostgreSQL;DB_CLOSE_DELAY=-1
+    driver-class-name: org.h2.Driver
+    username: sa
+    password:
+  jpa:
+    hibernate:
+      ddl-auto: create-drop
+    show-sql: false
+  cloud:
+    discovery:
+      enabled: false
+
+eureka:
+  client:
+    enabled: false
+    register-with-eureka: false
+    fetch-registry: false
+
+jwt:
+  secret: VGhpcy1pcy1hLXRlc3Qtc2VjcmV0LWtleS0xMjM0NTY3ODkw
